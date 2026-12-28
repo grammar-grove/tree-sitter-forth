@@ -10,7 +10,7 @@
     }
   ],
   "metadata": {
-    "version": "0.2.0",
+    "version": "0.1.0",
     "license": "MIT",
     "description": "Forth grammar for tree-sitter",
     "authors": [
@@ -19,11 +19,7 @@
       }
     ],
     "links": {
-      "repository": "https://github.com/AlexanderBrevig/tree-sitter-forth"
+      "repository": "https://github.com/grammar-grove/tree-sitter-forth"
     }
-  },
-  "bindings": {
-    "node": true,
-    "rust": true
   }
 }
